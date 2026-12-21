@@ -1,0 +1,11 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Ads found",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Ads",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

@@ -1,0 +1,305 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "advertiserName": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Advertiser",
+                "description": "Name of the business that posted the ad."
+            },
+            "facebookAccount": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Facebook account",
+                "description": "Facebook page that posted the ad."
+            },
+            "instagramAccount": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Instagram account",
+                "description": "Instagram handle linked to the advertiser."
+            },
+            "instagramUrl": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Instagram link",
+                "description": "Link to the Instagram account."
+            },
+            "postedAgo": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Posted",
+                "description": "How long ago the ad started running."
+            },
+            "adCopy": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Ad copy",
+                "description": "Main text of the ad."
+            },
+            "adFormat": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Format",
+                "description": "Video, Image, Carousel, etc."
+            },
+            "landingPage": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Landing page",
+                "description": "Where the ad sends people."
+            },
+            "landingPageType": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Landing page type",
+                "description": "Website, lead form, Messenger, WhatsApp, etc."
+            },
+            "searchTerm": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Search term",
+                "description": "Search term that found the ad."
+            },
+            "location": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Location",
+                "description": "Location that was searched."
+            },
+            "adLibraryUrl": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "See ad",
+                "description": "Link to the ad in the Meta Ad Library."
+            },
+            "headline": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Headline",
+                "description": "Headline under the ad."
+            },
+            "buttonText": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Button",
+                "description": "Button text on the ad."
+            },
+            "startDate": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Start date",
+                "description": "Date the ad started, YYYY-MM-DD."
+            },
+            "daysAgo": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Days ago",
+                "description": "Days since the ad started."
+            },
+            "isActive": {
+                "type": [
+                    "boolean",
+                    "null"
+                ],
+                "title": "Running now",
+                "description": "Whether the ad is still running."
+            },
+            "businessCategory": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Category",
+                "description": "Facebook page category."
+            },
+            "facebookFollowers": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Facebook followers",
+                "description": "As shown by Meta, e.g. 1.6K."
+            },
+            "instagramFollowers": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Instagram followers",
+                "description": "As shown by Meta, e.g. 2.7K."
+            },
+            "platforms": {
+                "type": [
+                    "array",
+                    "null"
+                ],
+                "title": "Platforms",
+                "description": "Where the ad runs."
+            },
+            "adId": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Ad ID",
+                "description": "Meta Ad Library ID."
+            },
+            "pageId": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Page ID",
+                "description": "Facebook page ID."
+            }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Ads",
+            "transformation": {
+                "fields": [
+                    "advertiserName",
+                    "facebookAccount",
+                    "instagramAccount",
+                    "instagramUrl",
+                    "postedAgo",
+                    "adCopy",
+                    "adFormat",
+                    "landingPage",
+                    "landingPageType",
+                    "searchTerm",
+                    "location",
+                    "adLibraryUrl",
+                    "headline",
+                    "buttonText",
+                    "startDate",
+                    "daysAgo",
+                    "isActive",
+                    "businessCategory",
+                    "facebookFollowers",
+                    "instagramFollowers",
+                    "platforms",
+                    "adId",
+                    "pageId"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "advertiserName": {
+                        "label": "Advertiser"
+                    },
+                    "facebookAccount": {
+                        "label": "Facebook account",
+                        "format": "link"
+                    },
+                    "instagramAccount": {
+                        "label": "Instagram account"
+                    },
+                    "instagramUrl": {
+                        "label": "Instagram link",
+                        "format": "link"
+                    },
+                    "postedAgo": {
+                        "label": "Posted"
+                    },
+                    "adCopy": {
+                        "label": "Ad copy"
+                    },
+                    "adFormat": {
+                        "label": "Format"
+                    },
+                    "landingPage": {
+                        "label": "Landing page",
+                        "format": "link"
+                    },
+                    "landingPageType": {
+                        "label": "Landing page type"
+                    },
+                    "searchTerm": {
+                        "label": "Search term"
+                    },
+                    "location": {
+                        "label": "Location"
+                    },
+                    "adLibraryUrl": {
+                        "label": "See ad",
+                        "format": "link"
+                    },
+                    "headline": {
+                        "label": "Headline"
+                    },
+                    "buttonText": {
+                        "label": "Button"
+                    },
+                    "startDate": {
+                        "label": "Start date"
+                    },
+                    "daysAgo": {
+                        "label": "Days ago",
+                        "format": "number"
+                    },
+                    "isActive": {
+                        "label": "Running now",
+                        "format": "boolean"
+                    },
+                    "businessCategory": {
+                        "label": "Category"
+                    },
+                    "facebookFollowers": {
+                        "label": "Facebook followers"
+                    },
+                    "instagramFollowers": {
+                        "label": "Instagram followers"
+                    },
+                    "platforms": {
+                        "label": "Platforms",
+                        "format": "array"
+                    },
+                    "adId": {
+                        "label": "Ad ID"
+                    },
+                    "pageId": {
+                        "label": "Page ID"
+                    }
+                }
+            }
+        }
+    }
+}

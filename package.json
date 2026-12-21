@@ -1,0 +1,13 @@
+{
+    "name": "la-ad-finder",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Finds local businesses that pay for Facebook and Instagram ads.",
+    "main": "src/main.js",
+    "scripts": { "start": "node src/main.js" },
+    "dependencies": {
+        "apify": "^3.5.0",
+        "playwright": "1.60.0"
+    },
+    "engines": { "node": ">=22" }
+}

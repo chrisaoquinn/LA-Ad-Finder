@@ -1,0 +1,90 @@
+{
+    "title": "Local Ad Finder",
+    "description": "Find local businesses that run Facebook and Instagram ads.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "searchTerms": {
+            "title": "Search terms",
+            "type": "array",
+            "description": "Types of business to look for. Add one or many.",
+            "editor": "stringList",
+            "minItems": 1,
+            "items": { "type": "string" },
+            "prefill": ["coffee shop", "car detailing", "physical therapy"]
+        },
+        "locations": {
+            "title": "Locations",
+            "type": "array",
+            "description": "Each location is added to each search term, so the ad must mention it. Add more areas (Santa Monica, Pasadena, Burbank...) to find more businesses. Leave empty to search the whole country.",
+            "editor": "stringList",
+            "items": { "type": "string" },
+            "prefill": ["Los Angeles"]
+        },
+        "maxAdAgeDays": {
+            "title": "Posted within the last X days",
+            "type": "integer",
+            "description": "Only keep ads that started in the last X days. Example: 30 = last month. 0 = any age.",
+            "editor": "number",
+            "unit": "days",
+            "minimum": 0,
+            "default": 90
+        },
+        "minAdAgeDays": {
+            "title": "Posted at least X days ago",
+            "type": "integer",
+            "description": "Optional. Only keep ads that have been around at least X days. 0 = off.",
+            "editor": "number",
+            "unit": "days",
+            "minimum": 0,
+            "default": 0
+        },
+        "maxAdsPerAccount": {
+            "title": "Max ads per account",
+            "type": "integer",
+            "description": "If Nike has 5 matching ads and this is 2, you get 2. 0 = no limit.",
+            "editor": "number",
+            "unit": "ads",
+            "minimum": 0,
+            "default": 1
+        },
+        "maxAdsPerSearchTerm": {
+            "title": "Max ads per search term",
+            "type": "integer",
+            "description": "Stop after saving this many ads for each search term.",
+            "editor": "number",
+            "unit": "ads",
+            "minimum": 1,
+            "maximum": 5000,
+            "default": 50
+        },
+        "onlyActiveAds": {
+            "title": "Only ads running right now",
+            "type": "boolean",
+            "description": "Turn off to include ads that have stopped.",
+            "default": true
+        },
+        "strictMatch": {
+            "title": "Remove unrelated ads",
+            "type": "boolean",
+            "description": "Meta's search returns some loosely related ads. When on, every word of your search term must show up in the ad or business name. Endings are flexible: detailing also matches detailer.",
+            "default": true
+        },
+        "getInstagramAccount": {
+            "title": "Look up Instagram account",
+            "type": "boolean",
+            "description": "Opens the ad details once per business to get the Instagram handle, followers and category. Turn off for faster runs.",
+            "default": true
+        },
+        "proxyConfiguration": {
+            "title": "Proxy",
+            "type": "object",
+            "description": "Residential US proxies are the most reliable option for Facebook.",
+            "editor": "proxy",
+            "sectionCaption": "Advanced",
+            "prefill": { "useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US" },
+            "default": { "useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": "US" }
+        }
+    },
+    "required": ["searchTerms"]
+}
