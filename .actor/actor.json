@@ -1,0 +1,16 @@
+{
+    "actorSpecification": 1,
+    "name": "la-ad-finder",
+    "title": "Local Ad Finder - Facebook & Instagram Ad Library",
+    "description": "Finds local businesses that pay for Facebook and Instagram ads.",
+    "version": "1.0",
+    "buildTag": "latest",
+    "minMemoryMbytes": 1024,
+    "maxMemoryMbytes": 8192,
+    "defaultMemoryMbytes": 2048,
+    "dockerfile": "../Dockerfile",
+    "readme": "../README.md",
+    "input": "../schemas/input_schema.json",
+    "output": "../schemas/output_schema.json",
+    "storages": { "dataset": "../schemas/dataset_schema.json" }
+}
